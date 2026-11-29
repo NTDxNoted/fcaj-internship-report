@@ -1,30 +1,31 @@
 # Hugo build output & lock files
-public/
-resources/
-.hugo_build.lock
+/public/
+/resources/
+/.hugo_build.lock
 
 # OS & Editor files
 .DS_Store
 Thumbs.db
-.vscode/
+/.vscode/
 
 # Theme files are committed directly inside themes/hugo-theme-learn
-.gitmodules
+/.gitmodules
 
-# Local working drafts & temporary source drops (kept locally, not pushed)
-Blogs_Posted.docx
-BLOG_CLOUDFRONT_SIGNLY.md
-FACEBOOK_POST_CLOUDFRONT_FCAJ.txt
-AMAZON CLOUDFRONT KIẾN TRÚC CDN VÀ.md
-HUONG_DAN_QUAY_VIDEO_VA_CHUP_ANH.md
-GROUP_SUMMARY.md
-Project.md
-TEAM_REVIEW_PROPOSAL_WORKSHOP.md
-AWS/
-WS/
-proposal/
+# Local working drafts & temporary source drops (root-anchored only)
+/Blogs_Posted.docx
+/BLOG_CLOUDFRONT_SIGNLY.md
+/FACEBOOK_POST_CLOUDFRONT_FCAJ.txt
+/AMAZON CLOUDFRONT KIẾN TRÚC CDN VÀ.md
+/HUONG_DAN_QUAY_VIDEO_VA_CHUP_ANH.md
+/GROUP_SUMMARY.md
+/Project.md
+/TEAM_REVIEW_PROPOSAL_WORKSHOP.md
+/AWS/
+/WS/
+/proposal/
 
 # Unused template / superseded blog images
-static/images/5-Workshop/
-static/images/2-Proposal/
-static/images/3-BlogsPosted/cloudfront-*.png
+/static/images/5-Workshop/
+/static/images/2-Proposal/
+/static/images/3-BlogsPosted/cloudfront-*.png
+/static/img/proposal/budget-estimate.png

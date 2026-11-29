@@ -1,47 +1,56 @@
 ---
 title: "Sharing and Feedback"
-date: 2026-11-25
+date: 2026-11-29
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
+translationKey: "feedback-7"
 ---
 
-### Overall Reflections on the First Cloud AI Journey (FCAJ)
+Through the **Workforce Bootcamp - First Cloud AI Journey (FCAJ)** program, I had the opportunity to study at the AWS Vietnam Office, exchange ideas with mentors and admins, and build **Alphabet Universe (Signly)** alongside my teammates. Below are my honest reflections and suggestions from the internship.
 
-**1. Learning & Working Environment**  
-The workspace at the **AWS Vietnam Office (26th Floor, Bitexco Financial Tower)** is welcoming, well-organized, and motivating. Whether attending quiet study sessions with teammates or joining lively hybrid events like the **AWS Cloud & AI Day Vietnam 2026 Watch Party**, the atmosphere consistently encouraged open technical discussion and peer learning.
+### General Feedback
 
-**2. Support from Mentors & FCAJ Admins**  
-FCAJ Mentors and Admins were approachable and practical — especially through deep-dive sessions such as **Taking AI from Prototype to Production** and the **CTO Sharing Session**. Rather than handing over ready-made fixes, they nudged us to think systematically about security, IAM least privilege, cost awareness, and resource clean-up so we truly owned our architecture.
+#### 1. Learning and Working Environment
+The workspace at the **AWS Vietnam Office (26th Floor, Bitexco Financial Tower)** is welcoming, focused, and clearly organized. Studying on-site with teammates or joining hybrid sessions like the **AWS Cloud & AI Day Vietnam 2026 Watch Party** made it easy to stay concentrated and have straightforward technical discussions.
 
-**3. Alignment with Information Technology Studies**  
-The program bridged university software engineering foundations (Web, Backend APIs, Relational Databases) directly with real-world cloud deployment practices on AWS.
+#### 2. Support from Mentors & FCAJ Admins
+FCAJ Mentors and Admins were approachable, candid, and practical — from reviewing project feasibility early on to sharing real-world lessons in sessions like **Taking AI from Prototype to Production** and the **CTO Sharing Session**. Rather than handing out copy-paste fixes, they guided us to question security, cost trade-offs, and resource clean-up so we truly understood our own system.
 
-**4. Learning & Skill Growth**  
-Across 11 weeks, my biggest takeaway was not only using services such as *EC2, S3, Polly, Cognito, CloudFront, Amplify,* and *CloudWatch*, but also learning how to read system logs, inspect browser Network traces, reason through *AWS Well-Architected* trade-offs, and collaborate across Frontend/Backend/Auth boundaries.
+#### 3. Relevance to Information Technology Studies
+The program connected university software engineering concepts (Web Frontend, Backend APIs, Relational Databases) directly with real production deployment on AWS, making the coursework feel much more concrete and useful.
 
-**5. Team Culture & Collaboration**  
-During end-to-end cloud integration, whenever issues surfaced (*CORS*, *Redirect URIs*, *Presigned URL expiry*), our team stayed calm, divided troubleshooting clearly, and verified fixes together until Signly ran smoothly over HTTPS.
+#### 4. Learning and Skill Development
+Across 11 weeks, my biggest gain was not just touching AWS services (*EC2, S3, Polly, Cognito, CloudFront, Amplify, CloudWatch*), but practicing systematic troubleshooting — reading logs, inspecting browser Network traces, reasoning through *AWS Well-Architected* trade-offs, and testing clean optimization paths.
 
-**6. Events & Enablement**  
-Access to curated events (*Internal Claude Chatbot Design, AWS Cloud & AI Day Watch Party, CTO Talk, AI Prototype to Production*) alongside clear Workshop rubrics gave our learning journey a concrete, motivating structure.
+#### 5. Team Culture and Collaboration
+Our team kept roles and expectations clear. Whenever integration bugs surfaced (*CORS*, *Redirect URIs*, *Presigned URL expiry*), everyone stayed calm, isolated root causes step by step, and verified fixes together until Signly ran cleanly over HTTPS.
+
+#### 6. Program Support & Enablement
+Having clear Workshop milestones, access to study resources, flexible scheduling, and curated technical events (*Internal Claude Chatbot Design, AWS Cloud & AI Day Watch Party, CTO Talk, AI Prototype to Production*) gave our cohort a structured and motivating roadmap.
 
 ---
 
-### Key Feedback Questions
+### Further Reflections
 
-* **What did you find most satisfying during your internship?**  
-  Seeing **Signly** run completely end-to-end on AWS over HTTPS — signing in through Cognito + Google OAuth2, listening to Polly/S3 audio, and spelling words via real-time webcam hand gestures without relying on any `localhost` server.
+* **What did you appreciate most during the internship?**  
+  Seeing **Signly** run completely end-to-end on AWS over HTTPS — signing in via Cognito + Google OAuth2, playing Polly/S3 pronunciation audio, and spelling words through real-time webcam hand gestures without depending on any `localhost` server.
 
-* **What could be improved for future interns?**  
-  It would be very helpful to share a short **"Common Cloud Integration Pitfalls" cheat sheet** for beginners (for instance, CloudFront Free Plan WAF permission nuances, handling *Mixed Content* between HTTPS frontends and HTTP EC2 origins, and matching Cognito `Allowed sign-out URLs`), saving teams hours during final deployment integration.
+* **What do you think the program could improve for future interns?**  
+  Sharing a short **"Common Cloud Integration Pitfalls" cheat sheet** for newcomers (such as CloudFront Free Plan WAF permission quirks, handling *Mixed Content* between HTTPS frontends and HTTP EC2 origins, and matching Cognito `Allowed sign-out URLs`) would help teams troubleshoot faster during final integration. Adding a few informal ice-breaker sessions early on could also help students connect more easily.
 
-* **Would you recommend the FCAJ program to friends? Why?**  
-  **Yes, definitely.** FCAJ goes far beyond passive tutorials: it pushes students to design an architecture, justify cost trade-offs, ship a working product, and document everything cleanly end-to-end — invaluable preparation for real engineering roles.
+* **Would you recommend this internship to your friends? Why?**  
+  **Yes, definitely.** FCAJ goes well beyond passive tutorials — it pushes students to reason through architecture, justify costs, debug real cloud issues, and ship a working system end-to-end.
 
 ---
 
 ### Suggestions & Expectations
 
-* **Satisfaction Level:** Very satisfied with the curriculum structure, community events, and mentorship throughout the program.
-* **Future Wishes:** Keep hosting hybrid *Watch Parties* and *Prototype-to-Production* engineering talks, and consider adding an introductory hands-on clinic on *Infrastructure as Code (AWS CDK / Terraform)* for upcoming cohorts.
+* **What would you suggest to improve the internship experience?**  
+  Consider hosting a short hands-on clinic on **Infrastructure as Code (AWS CDK / Terraform)** alongside the existing deployment guides so students can practise reproducible cloud setups early.
+
+* **Would you like to continue participating in this program in the future?**  
+  Yes — I would gladly stay involved in future community events, talks, or advanced tracks to deepen my AWS architecture skills and learn from experienced practitioners.
+
+* **Any other feedback you would like to share:**  
+  Thank you to the AWS Vietnam mentors, FCAJ admins, and my teammates for a clear, practical, and memorable 11-week journey.

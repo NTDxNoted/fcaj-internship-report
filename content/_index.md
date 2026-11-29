@@ -28,7 +28,7 @@ chapter: false
 
 &emsp; **Capstone Project:** Signly (Alphabet Universe) — Interactive English Vocabulary & Hand-Gesture Learning Web App on AWS
 
-![Your profile picture](/images/avatar.png)
+{{< avatar-image file="avatar.jpg" alt="Luong Tan Loc" >}}
 
 ### Report Content
 

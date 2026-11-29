@@ -1,0 +1,8 @@
+{{- $file := .Get "file" | default "avatar.jpg" -}}
+{{- $alt := .Get "alt" | default "Lương Tấn Lộc" -}}
+{{- $src := printf "images/%s" $file -}}
+<div style="margin: 1.25rem 0;">
+  <a href="{{ $src | relURL }}" target="_blank" rel="noopener">
+    <img src="{{ $src | relURL }}" alt="{{ $alt }}" loading="lazy" style="display: block; max-width: min(100%, 300px); height: auto; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.14);">
+  </a>
+</div>

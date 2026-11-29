@@ -28,7 +28,7 @@ chapter: false
 
 &emsp; **Dự án thực tập:** Signly (Alphabet Universe) — Web học từ vựng tiếng Anh kết hợp nhận diện cử chỉ tay trên AWS
 
-![Ảnh đại diện của bạn](/images/avatar.png)
+{{< avatar-image file="avatar.jpg" alt="Lương Tấn Lộc" >}}
 
 ### Nội dung báo cáo
 

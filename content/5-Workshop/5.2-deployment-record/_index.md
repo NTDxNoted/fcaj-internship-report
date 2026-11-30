@@ -16,6 +16,7 @@ translationKey: "workshop-5-2"
 | **Backend Daemon** | systemd unit **`alphabet-universe-backend.service`** (Spring Boot 4.1.1, port `8080`) |
 | **Database** | Amazon RDS PostgreSQL **`alphabet-lab-postgres`** (`db.t4g.micro`, Single-AZ, encrypted `20 GiB gp2`) |
 | **Media & Speech AI** | S3 bucket **`wordmotion-topic-images`** (`topic-images/`, `vocabulary-audio/`) + Polly **`Joanna`** |
+| **Private S3 Routing** | VPC Gateway Endpoint **`alphabet-lab-s3-gateway`** (`vpce-01b53ae0f9f90ca02`, `com.amazonaws.us-east-1.s3`, `$0.00/mo`) |
 | **HTTPS API Edge** | CloudFront Distribution **`SignLy`** (`dbnmkfeh4hw8u.cloudfront.net`) + **AWS WAF** (`Monitor/Count`) |
 | **Identity** | Amazon Cognito User Pool (`us-east-1_i2fjAyM0t`) & App Client **`AlphabetUniverse`** + Google IdP |
 | **Operations & Audit** | SNS **`AU-LAB-EC2-Alerts`**, 3 **`AU-LAB-EC2-*`** Alarms, CloudTrail **`alphabetuniverse-audit-trail`** |

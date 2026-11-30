@@ -38,10 +38,10 @@ translationKey: "workshop-5-9"
 
 ---
 
-### 3. Danh mục Clean up Tài nguyên (14 Dịch vụ AWS — Vị trí Thao tác Xóa)
+### 3. Danh mục Clean up Tài nguyên (15 Tài nguyên AWS — Vị trí Thao tác Xóa)
 
 > **Phạm vi thực hiện: CHỈ CHỤP ẢNH VỊ TRÍ XÓA — KHÔNG XÓA TÀI NGUYÊN KHI ĐANG CHẤM ĐIỂM.**  
-> Mục này ghi lại chính xác vị trí quản lý và xóa từng tài nguyên của Alphabet Universe để thực hiện sau khi hoàn tất nghiệm thu FCAJ và đã sao lưu dữ liệu cục bộ. Toàn bộ 14 ảnh minh chứng dưới đây chỉ chụp vị trí nút/menu xóa mà **chưa thực thi xóa** nhằm giữ nguyên hệ thống demo.
+> Mục này ghi lại chính xác vị trí quản lý và xóa từng tài nguyên của Alphabet Universe để thực hiện sau khi hoàn tất nghiệm thu FCAJ và đã sao lưu dữ liệu cục bộ. Toàn bộ 15 ảnh minh chứng dưới đây chỉ chụp vị trí nút/menu xóa mà **chưa thực thi xóa** nhằm giữ nguyên hệ thống demo.
 
 #### 1. AWS Amplify
 * **Tài nguyên:** `english-learn-game-FE` · **Region:** `ap-southeast-2`
@@ -121,8 +121,14 @@ translationKey: "workshop-5-9"
 
 {{< workshop-image file="5.8-cleanup-iam.png" alt="AWS IAM: vị trí xóa — chưa thực thi" caption="Hình 5.9.13. AWS IAM: vị trí xóa — chưa thực thi." >}}
 
-#### 14. Amazon VPC
+#### 14. VPC Endpoint (S3 Gateway)
+* **Tài nguyên:** `alphabet-lab-s3-gateway` (`vpce-01b53ae0f9f90ca02`, `com.amazonaws.us-east-1.s3`, `alphabet-lab-vpc`) · **Region:** `us-east-1`
+* **Đường dẫn:** *VPC → Endpoints → Chọn `alphabet-lab-s3-gateway` → Actions → Delete VPC endpoints* (xóa trước khi xóa VPC) ([Tài liệu AWS](https://docs.aws.amazon.com/vpc/latest/privatelink/delete-endpoint.html))
+
+{{< workshop-image file="5.8-cleanup-vpc-endpoint.png" alt="VPC Endpoint (S3 Gateway): vị trí xóa — chưa thực thi" caption="Hình 5.9.14. VPC Endpoint (S3 Gateway): vị trí xóa — chưa thực thi." >}}
+
+#### 15. Amazon VPC
 * **Tài nguyên:** `alphabet-lab-vpc` (`10.20.0.0/16`) · **Region:** `us-east-1`
 * **Đường dẫn:** *VPC → Your VPCs → Chọn VPC → Actions → Delete VPC* ([Tài liệu AWS](https://docs.aws.amazon.com/vpc/latest/userguide/delete-vpc.html))
 
-{{< workshop-image file="5.8-cleanup-vpc.png" alt="Amazon VPC: vị trí xóa — chưa thực thi" caption="Hình 5.9.14. Amazon VPC: vị trí xóa — chưa thực thi." >}}
+{{< workshop-image file="5.8-cleanup-vpc.png" alt="Amazon VPC: vị trí xóa — chưa thực thi" caption="Hình 5.9.15. Amazon VPC: vị trí xóa — chưa thực thi." >}}

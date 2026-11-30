@@ -38,7 +38,7 @@ translationKey: "workshop-5-9"
 
 ---
 
-### 3. Resource Clean-up Reference (14 AWS Services — Deletion Control Locations)
+### 3. Resource Clean-up Reference (15 AWS Resources — Deletion Control Locations)
 
 > **Scope: SCREENSHOTS ONLY — DO NOT DELETE RESOURCES WHILE GRADING IS IN PROGRESS.**  
 > This section documents where each Alphabet Universe AWS resource is deleted once final FCAJ evaluation concludes and local SQL backups are archived. Every screenshot below captures the live resource name/ID, current state, and deletion control **without executing deletion**.
@@ -121,8 +121,14 @@ translationKey: "workshop-5-9"
 
 {{< workshop-image file="5.8-cleanup-iam.png" alt="AWS IAM role deletion control location" caption="Figure 5.9.13. AWS IAM: deletion control — not executed." >}}
 
-#### 14. Amazon VPC
+#### 14. VPC Endpoint (S3 Gateway)
+* **Resource:** `alphabet-lab-s3-gateway` (`vpce-01b53ae0f9f90ca02`, `com.amazonaws.us-east-1.s3`, `alphabet-lab-vpc`) · **Region:** `us-east-1`
+* **Navigation:** *VPC → Endpoints → Select `alphabet-lab-s3-gateway` → Actions → Delete VPC endpoints* (delete before deleting the VPC) ([AWS Docs](https://docs.aws.amazon.com/vpc/latest/privatelink/delete-endpoint.html))
+
+{{< workshop-image file="5.8-cleanup-vpc-endpoint.png" alt="S3 Gateway VPC Endpoint deletion control location" caption="Figure 5.9.14. VPC Endpoint (S3 Gateway): deletion control — not executed." >}}
+
+#### 15. Amazon VPC
 * **Resource:** `alphabet-lab-vpc` (`10.20.0.0/16`) · **Region:** `us-east-1`
 * **Navigation:** *VPC → Your VPCs → Select VPC → Actions → Delete VPC* ([AWS Docs](https://docs.aws.amazon.com/vpc/latest/userguide/delete-vpc.html))
 
-{{< workshop-image file="5.8-cleanup-vpc.png" alt="Amazon VPC deletion control location" caption="Figure 5.9.14. Amazon VPC: deletion control — not executed." >}}
+{{< workshop-image file="5.8-cleanup-vpc.png" alt="Amazon VPC deletion control location" caption="Figure 5.9.15. Amazon VPC: deletion control — not executed." >}}

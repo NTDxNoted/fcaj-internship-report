@@ -34,3 +34,11 @@ The deployment provisions **`alphabet-lab-vpc`** (`10.20.0.0/16`) in `us-east-1`
 | **RDS Database SG** | `TCP 5432` solely from **Backend EC2 SG** | Restricts PostgreSQL connections strictly to the backend server. |
 
 {{< workshop-image file="5.3.1-security-groups.png" alt="Actual inbound rules on Backend and RDS Security Groups" caption="Figure 5.3.1.3. Inbound Security Group rules for the Backend EC2 instance and RDS PostgreSQL." >}}
+
+---
+
+### 4. Amazon S3 Gateway VPC Endpoint
+
+An **S3 Gateway VPC Endpoint** (**`alphabet-lab-s3-gateway`**, `vpce-01b53ae0f9f90ca02`, `com.amazonaws.us-east-1.s3`, Type `Gateway`, `$0.00/month`) is attached to **`alphabet-lab-public-rt`** inside `alphabet-lab-vpc`. All EC2-to-S3 media uploads (`topic-images/`, `vocabulary-audio/`) travel over the private AWS network without traversing the public Internet or incurring NAT Gateway fees.
+
+{{< workshop-image file="5.3.1-s3-vpc-endpoint.png" alt="S3 Gateway VPC Endpoint attached to alphabet-lab-vpc" caption="Figure 5.3.1.4. Amazon S3 Gateway VPC Endpoint (alphabet-lab-s3-gateway — Available) attached to alphabet-lab-vpc." >}}

@@ -34,3 +34,11 @@ Hệ thống sử dụng VPC **`alphabet-lab-vpc`** với dải CIDR **`10.20.0.
 | **RDS Database SG** | `TCP 5432` chỉ từ **Backend EC2 SG** | Ngăn chặn mọi kết nối cơ sở dữ liệu không xuất phát từ máy chủ ứng dụng. |
 
 {{< workshop-image file="5.3.1-security-groups.png" alt="Inbound rules thực tế của Backend SG và RDS SG" caption="Hình 5.3.1.3. Inbound rules của Security Group máy chủ Backend và RDS PostgreSQL." >}}
+
+---
+
+### 4. Cấu hình Amazon S3 Gateway VPC Endpoint
+
+Dự án tạo **S3 Gateway VPC Endpoint** (**`alphabet-lab-s3-gateway`**, `vpce-01b53ae0f9f90ca02`, `com.amazonaws.us-east-1.s3`, loại `Gateway`, miễn phí **`$0,00/tháng`**) gắn trực tiếp vào **`alphabet-lab-public-rt`** trong `alphabet-lab-vpc`. Nhờ đó toàn bộ lưu lượng từ EC2 đẩy ảnh và file MP3 lên S3 đi trên mạng nội bộ AWS mà không ra Internet công cộng hay tốn phí NAT Gateway.
+
+{{< workshop-image file="5.3.1-s3-vpc-endpoint.png" alt="S3 Gateway VPC Endpoint gắn vào alphabet-lab-vpc" caption="Hình 5.3.1.4. Amazon S3 Gateway VPC Endpoint (alphabet-lab-s3-gateway — Available) gắn với VPC alphabet-lab-vpc." >}}

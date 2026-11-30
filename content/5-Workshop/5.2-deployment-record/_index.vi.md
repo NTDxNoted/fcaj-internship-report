@@ -16,6 +16,7 @@ translationKey: "workshop-5-2"
 | **Tiến trình Backend** | Dịch vụ systemd **`alphabet-universe-backend.service`** (Spring Boot 4.1.1, cổng `8080`) |
 | **Cơ sở dữ liệu** | Amazon RDS PostgreSQL **`alphabet-lab-postgres`** (`db.t4g.micro`, Single-AZ, `20 GiB gp2` mã hóa) |
 | **Lưu trữ Media & AI** | S3 bucket **`wordmotion-topic-images`** (`topic-images/`, `vocabulary-audio/`) + Polly **`Joanna`** |
+| **Định tuyến S3 nội bộ** | VPC Gateway Endpoint **`alphabet-lab-s3-gateway`** (`vpce-01b53ae0f9f90ca02`, `com.amazonaws.us-east-1.s3`, `$0,00/tháng`) |
 | **Điểm vào HTTPS API** | CloudFront Distribution **`SignLy`** (`dbnmkfeh4hw8u.cloudfront.net`) kèm **AWS WAF** (`Monitor/Count`) |
 | **Danh tính** | Amazon Cognito User Pool (`us-east-1_i2fjAyM0t`) & App Client **`AlphabetUniverse`** + Google IdP |
 | **Giám sát & Kiểm toán** | SNS **`AU-LAB-EC2-Alerts`**, 3 Alarms **`AU-LAB-EC2-*`**, CloudTrail **`alphabetuniverse-audit-trail`** |

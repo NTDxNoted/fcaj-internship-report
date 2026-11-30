@@ -67,7 +67,7 @@ The backend and RDS use **`us-east-1` — N. Virginia**. Amplify is currently ma
 - **Amazon S3:** store images/audio and maintain a separate audit-log bucket.
 - **Amazon EC2:** run the Java Spring Boot REST API.
 - **Amazon EBS:** store the EC2 operating system and application.
-- **Amazon VPC:** separate application/database subnets and control routing/connectivity.
+- **Amazon VPC:** separate application/database subnets, control routing/connectivity, and route EC2-to-S3 traffic privately via an **S3 Gateway VPC Endpoint (`$0.00`)** without a NAT Gateway.
 - **Amazon RDS for PostgreSQL:** persist local users and learning/game business data.
 - **AWS Systems Manager:** administer EC2 using Session Manager and Run Command.
 - **Amazon CloudWatch:** observe logs, metrics and resource health.

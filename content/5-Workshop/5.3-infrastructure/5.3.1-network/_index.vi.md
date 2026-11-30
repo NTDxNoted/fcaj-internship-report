@@ -19,7 +19,7 @@ Hệ thống sử dụng VPC **`alphabet-lab-vpc`** với dải CIDR **`10.20.0.
 
 ### 2. Bảng định tuyến (Route Tables)
 
-* **Public Route Table:** Định tuyến nội bộ `10.20.0.0/16 → local` và `0.0.0.0/0 → igw-...` (Internet Gateway).
+* **Public Route Table:** Định tuyến nội bộ `10.20.0.0/16 → local`, `0.0.0.0/0 → igw-...` (Internet Gateway), và kết nối nội bộ tới Amazon S3 qua **VPC Endpoint (S3 Gateway — `$0,00`)** không phát sinh phí NAT Gateway.
 * **Private DB Route Table:** Chỉ giữ tuyến nội bộ `10.20.0.0/16 → local`, đảm bảo cơ sở dữ liệu hoàn toàn cô lập khỏi Internet công cộng.
 
 {{< workshop-image file="5.3.1-routes.png" alt="Bảng định tuyến của public subnet và private DB subnets" caption="Hình 5.3.1.2. Cấu hình Route Tables cho public subnet và private DB subnets." >}}

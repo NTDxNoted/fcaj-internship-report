@@ -19,7 +19,7 @@ The deployment provisions **`alphabet-lab-vpc`** (`10.20.0.0/16`) in `us-east-1`
 
 ### 2. Route Tables
 
-* **Public Route Table:** Routes `10.20.0.0/16 → local` and `0.0.0.0/0 → igw-...` (Internet Gateway).
+* **Public Route Table:** Routes `10.20.0.0/16 → local`, `0.0.0.0/0 → igw-...` (Internet Gateway), and private Amazon S3 access via **VPC Endpoint (S3 Gateway, `$0.00`)** without NAT Gateway charges.
 * **Private DB Route Table:** Retains `10.20.0.0/16 → local` only, guaranteeing private VPC-only database communication.
 
 {{< workshop-image file="5.3.1-routes.png" alt="Public and private DB route tables" caption="Figure 5.3.1.2. Active route tables for public and private DB subnets." >}}

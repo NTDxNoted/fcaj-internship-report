@@ -67,7 +67,7 @@ Backend và RDS sử dụng Region **`us-east-1` — N. Virginia**. Amplify hi�
 - **Amazon S3:** lưu ảnh, audio và bucket riêng cho nhật ký audit.
 - **Amazon EC2:** chạy REST API Java Spring Boot.
 - **Amazon EBS:** lưu hệ điều hành và ứng dụng của EC2.
-- **Amazon VPC:** phân tách subnet ứng dụng/database, định tuyến và kiểm soát kết nối.
+- **Amazon VPC:** phân tách subnet ứng dụng/database, định tuyến, kiểm soát kết nối và định tuyến nội bộ từ EC2 tới S3 qua **VPC Endpoint (S3 Gateway — `$0,00`)** không cần NAT Gateway.
 - **Amazon RDS for PostgreSQL:** lưu dữ liệu người dùng local và nghiệp vụ học/game.
 - **AWS Systems Manager:** quản trị EC2 bằng Session Manager và Run Command.
 - **Amazon CloudWatch:** theo dõi log, metrics và tình trạng tài nguyên.
